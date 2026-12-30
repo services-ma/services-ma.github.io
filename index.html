@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Services — Video, content and websites</title>
+<meta name="description" content="Services is a small studio for short-form video editing, UGC ads, YouTube channel management, explainer videos, ad copy, content writing and translation, social media and websites.">
+<meta name="theme-color" content="#0b0b0c">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230b0b0c'/%3E%3Crect x='16' y='42' width='32' height='6' fill='%23e0242f'/%3E%3Ctext x='32' y='36' font-family='Helvetica,Arial' font-size='30' font-weight='700' fill='%23fff' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E">
+<style>
+  :root{
+    --bg:#0b0b0c;
+    --bg-2:#111114;
+    --line:#232329;
+    --text:#f2f2f4;
+    --muted:#a2a2ad;
+    --accent:#e0242f;
+    --max:1120px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--text);
+    font:400 17px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Helvetica,Arial,sans-serif;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+  header.site{
+    position:sticky;top:0;z-index:10;
+    background:rgba(11,11,12,.86);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  header.site .wrap{display:flex;align-items:center;justify-content:space-between;height:66px;gap:16px}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:.14em;font-size:14px;text-transform:uppercase}
+  .mark{width:26px;height:26px;border-radius:6px;background:#151519;border:1px solid var(--line);display:grid;place-items:center;position:relative;flex:none}
+  .mark span{font-size:14px;font-weight:700;line-height:1;transform:translateY(-2px)}
+  .mark i{position:absolute;left:5px;right:5px;bottom:5px;height:3px;background:var(--accent);border-radius:1px}
+  nav.top{display:flex;gap:26px;font-size:14px;color:var(--muted)}
+  nav.top a:hover{color:var(--text)}
+  .btn{
+    display:inline-block;padding:11px 18px;border-radius:8px;font-size:14px;font-weight:600;
+    border:1px solid var(--accent);background:var(--accent);color:#fff;transition:opacity .15s ease;
+  }
+  .btn:hover{opacity:.88}
+  .btn.ghost{background:transparent;border-color:var(--line);color:var(--text)}
+  .btn.ghost:hover{border-color:#3a3a44}
+  section{padding:88px 0;border-bottom:1px solid var(--line)}
+  .hero{padding:104px 0 96px;border-bottom:1px solid var(--line)}
+  .eyebrow{
+    display:flex;align-items:center;gap:10px;
+    font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin:0 0 26px;
+  }
+  .eyebrow::before{content:"";width:26px;height:2px;background:var(--accent);display:block}
+  h1{
+    font-size:clamp(34px,6vw,60px);line-height:1.08;letter-spacing:-.02em;
+    margin:0 0 22px;max-width:19ch;font-weight:700;
+  }
+  h1 em{font-style:normal;color:var(--accent)}
+  .lead{font-size:clamp(17px,2.2vw,20px);color:var(--muted);max-width:56ch;margin:0 0 34px}
+  .actions{display:flex;flex-wrap:wrap;gap:12px}
+  h2{font-size:clamp(24px,3.4vw,34px);letter-spacing:-.01em;margin:0 0 10px;font-weight:700}
+  .sub{color:var(--muted);margin:0 0 44px;max-width:60ch}
+  .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+  .card{
+    border:1px solid var(--line);border-radius:12px;padding:26px 24px;background:var(--bg-2);
+  }
+  .card .num{font-size:12px;letter-spacing:.14em;color:var(--accent);font-weight:700}
+  .card h3{font-size:19px;margin:10px 0 10px;letter-spacing:-.01em}
+  .card p{margin:0;color:var(--muted);font-size:16px}
+  .work{display:grid;grid-template-columns:1.05fr .95fr;gap:22px}
+  .panel{border:1px solid var(--line);border-radius:12px;padding:30px 28px;background:var(--bg-2)}
+  .panel h3{margin:0 0 12px;font-size:21px}
+  .panel p{margin:0 0 14px;color:var(--muted)}
+  .panel p:last-child{margin-bottom:0}
+  .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+  .tag{font-size:12px;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:5px 11px}
+  .about{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:start}
+  .about p{color:var(--muted);margin:0 0 16px}
+  .about strong{color:var(--text);font-weight:600}
+  .contact{background:var(--bg-2);border-bottom:none}
+  .contact .wrap{display:grid;grid-template-columns:1fr auto;gap:32px;align-items:center}
+  .mail{font-size:clamp(22px,4vw,34px);font-weight:700;letter-spacing:-.01em;border-bottom:2px solid var(--accent);padding-bottom:4px;word-break:break-word}
+  .mail:hover{color:var(--accent)}
+  .reply{color:var(--muted);font-size:15px;margin:14px 0 0}
+  footer{padding:34px 0;color:var(--muted);font-size:14px}
+  footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+  @media (max-width:820px){
+    nav.top{display:none}
+    section{padding:64px 0}
+    .hero{padding:72px 0 64px}
+    .grid,.work,.about{grid-template-columns:1fr}
+    .contact .wrap{grid-template-columns:1fr}
+    .about{gap:26px}
+  }
+  @media (max-width:420px){
+    body{font-size:16px}
+    .wrap{padding:0 18px}
+  }
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Services — home">
+      <span class="mark"><span>S</span><i></i></span>
+      Services
+    </a>
+    <nav class="top">
+      <a href="#services">Services</a>
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn" href="#contact">Start a project</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <div class="hero">
+    <div class="wrap">
+      <p class="eyebrow">Video, content and web studio</p>
+      <h1>We make video and websites that <em>hold attention</em>.</h1>
+      <p class="lead">Services is a small studio working remotely from Morocco. We edit short-form video, produce UGC ads, run YouTube channels, write the copy that goes with them, and build the websites they live on.</p>
+      <div class="actions">
+        <a class="btn" href="mailto:mpol41062@gmail.com?subject=Project%20enquiry">Start a project</a>
+        <a class="btn ghost" href="#services">See what we do</a>
+      </div>
+    </div>
+  </div>
+
+  <section id="services">
+    <div class="wrap">
+      <h2>What we do</h2>
+      <p class="sub">Eight services that fit together. Take one, or hand us the whole pipeline from script to launch.</p>
+      <div class="grid">
+
+        <article class="card">
+          <div class="num">01</div>
+          <h3>Short-form video editing</h3>
+          <p>Shorts, Reels and TikToks cut from your long videos or shot for the format. A hook in the first two seconds, clean captions, pacing that carries to the last frame.</p>
+        </article>
+
+        <article class="card">
+          <div class="num">02</div>
+          <h3>UGC ads</h3>
+          <p>Vertical ads that look like creator content, not commercials. We write the script, direct the shooting, then edit with captions and three hook variants for testing.</p>
+        </article>
+
+        <article class="card">
+          <div class="num">03</div>
+          <h3>YouTube channel management</h3>
+          <p>Titles, thumbnails, descriptions, uploads and a publishing calendar. We read the retention graph after each release and adjust the next batch.</p>
+        </article>
+
+        <article class="card">
+          <div class="num">04</div>
+          <h3>Explainer and what-if video production</h3>
+          <p>Scripted explainers and hypothetical scenario videos: research, script, edit, motion graphics and sound. Built to stay clear when the subject gets complicated.</p>
+        </article>
+
+        <article class="card">
+          <div class="num">05</div>
+          <h3>Ad copy and scripts</h3>
+          <p>Hooks, headlines and full video scripts written for the platform they run on, delivered with two or three alternates so you can test rather than guess.</p>
+        </article>
+
+        <article class="card">
+          <div class="num">06</div>
+          <h3>Content writing and translation</h3>
+          <p>Articles, scripts and captions in Arabic, French, English and German. Translation that reads as if it was written in the target language, not converted into it.</p>
+        </article>
+
+        <article class="card">
+          <div class="num">07</div>
+          <h3>Social media management</h3>
+          <p>Content calendar, posting, captions, replies to comments, and a short monthly read on what worked and what to change.</p>
+        </article>
+
+        <article class="card">
+          <div class="num">08</div>
+          <h3>Website design and development</h3>
+          <p>Business sites, landing pages and online stores. Designed and built in-house, quick to load on a phone, and simple for you to update afterwards.</p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="work">
+    <div class="wrap">
+      <h2>Selected work</h2>
+      <p class="sub">A short list, honestly described. What we show here is work we run ourselves.</p>
+      <div class="work">
+
+        <article class="panel">
+          <h3>Our own channels</h3>
+          <p>We run German-language YouTube channels in the explainer and what-if space: long-form videos written, edited, titled and published in-house.</p>
+          <p>That means scripting for a German-speaking audience, cutting to keep people watching, and treating titles and thumbnails as part of the edit rather than an afterthought.</p>
+          <div class="tags">
+            <span class="tag">German-language YouTube</span>
+            <span class="tag">Explainer and what-if</span>
+            <span class="tag">Long-form</span>
+            <span class="tag">Titles and thumbnails</span>
+          </div>
+        </article>
+
+        <article class="panel">
+          <h3>This site</h3>
+          <p>The page you are reading is our own work: designed and hand-built in-house, no template, no page builder.</p>
+          <p>It is the sample for the web service: fast, readable on a phone, and made to explain a business in a few screens.</p>
+          <div class="tags">
+            <span class="tag">Design</span>
+            <span class="tag">Hand-coded</span>
+            <span class="tag">Responsive</span>
+            <span class="tag">GitHub Pages</span>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap about">
+      <div>
+        <h2>About</h2>
+        <p><strong>Services</strong> is a small studio based in Morocco, working remotely with clients across time zones.</p>
+      </div>
+      <div>
+        <p>We keep the team small on purpose. The person who plans your video is the person who cuts it, so nothing gets lost between a brief and the final file.</p>
+        <p>We work in Arabic, French, English and German, and we answer questions in the language you write to us in.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="wrap">
+      <div>
+        <h2>Tell us what you need</h2>
+        <p class="sub" style="margin-bottom:22px">A sentence about the project is enough to start. If you already have footage, a script or a deadline, send that too.</p>
+        <a class="mail" href="mailto:mpol41062@gmail.com">mpol41062@gmail.com</a>
+        <p class="reply">We reply within one working day.</p>
+      </div>
+      <div>
+        <a class="btn" href="mailto:mpol41062@gmail.com?subject=Project%20enquiry">Email us</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="y">2026</span> Services — Morocco, working remotely.</span>
+    <span>Video · Content · Web</span>
+  </div>
+</footer>
+
+<script>document.getElementById('y').textContent=new Date().getFullYear();</script>
+</body>
+</html>
